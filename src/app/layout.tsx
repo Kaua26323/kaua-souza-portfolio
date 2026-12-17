@@ -1,4 +1,3 @@
-// @ts-expect-error CSS imports are handled by Next.js at build time.
 import "./globals.css";
 
 import type { Metadata } from "next";
